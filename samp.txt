@@ -1,5 +1,5 @@
 car = Lancer
-Fruit = Apple
+Fruit = Mango
 Food = Biriyani
 
 HDA doesn't have just one universal expansion—most commonly in computing it means Head Disk Assembly (or High Definition Audio)
