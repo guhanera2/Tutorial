@@ -5,6 +5,7 @@ Bike = Hunter
 Phone = Samsung
 Place = Erode
 College = Anna University
+Movie = Irandu Vaanam
 
 HDA doesn't have just one universal expansion—most commonly in computing it means Head Disk Assembly (or High Definition Audio)
 while in healthcare and government it often refers to the Healthcare Distribution Alliance, Housing Development Agency, or Haldia Development Authority
